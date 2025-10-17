@@ -1,0 +1,22 @@
+﻿{
+  "name": "@dynamicaaa/unrpyc-js",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Node.js wrapper around unrpyc powered by PyRunner (bundled with RPX).",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "keywords": [
+    "renpy",
+    "unrpyc",
+    "decompiler",
+    "python",
+    "wrapper"
+  ],
+  "author": "Dynamicaaa",
+  "license": "MIT",
+  "dependencies": {
+    "@dynamicaaa/pyrunner": "^1.0.0"
+  }
+}
